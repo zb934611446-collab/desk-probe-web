@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer"><title>本机验证测试</title>
+<link rel="stylesheet" href="probe.css"><script defer src="probe.js"></script></head>
+<body><main>
+<header><small>DEVICE CHECK　 /　 PRF</small><h1>本机验证测试</h1>
+<p>验证这台设备能否重复解密同一段测试文字。没有账号输入框，结果只在本页显示。</p></header>
+<section><h2>选择这台设备</h2>
+<p id="guide">在 Android 上使用 Chrome 或 Edge。选择本机保存的通行密钥。只在系统弹窗验证。前三步允许，最后一步取消。</p>
+<p>临时通行密钥名为 <strong>PRF Demo</strong>。请勿刷新。结束后可在通行密钥管理器中删除它。</p>
+<ol id="steps"><li>创建临时凭据</li><li>第一次验证并加密</li><li>第二次验证并解密</li><li>取消验证，检查保护</li></ol>
+<button id="go" disabled>正在检查</button><p id="msg" role="status" aria-live="polite"></p></section>
+<section><h2>结果</h2><p>只需反馈这里的测试状态与浏览器名称。不要提供验证码、口令或截图。</p><output id="out">尚未开始</output></section>
+</main></body></html>
