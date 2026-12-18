@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer"><title>复核已有测试凭据</title>
+<link rel="stylesheet" href="probe.css"><script defer src="single.js"></script></head>
+<body><main>
+<header><small>DEVICE CHECK　 /　 ONE INPUT</small><h1>复核已有测试凭据</h1>
+<p>每次只请求一组加密材料。结果仅在本页显示，无需输入任何内容。</p></header>
+<section><h2>仅选择 PRF Demo</h2>
+<p>请使用刚才的浏览器。前 3 次都选本机的 PRF Demo，最后一次取消。如果没有这条凭据，请取消并停止。这里不会创建新凭据。</p>
+<button id="start" disabled>准备中</button><p id="tip" role="status"></p>
+<output id="out">尚未开始</output>
+</section></main></body></html>
